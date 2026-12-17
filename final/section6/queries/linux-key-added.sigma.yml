@@ -1,0 +1,25 @@
+title: SSH Key Added After the Linux Baseline
+id: 89a031e4-3129-4412-b886-34d860d103ee
+status: test
+description: Review each new user and key digest pair returned by the scheduled authorized_keys query after baseline initialization.
+references:
+    - https://osquery.readthedocs.io/en/stable/deployment/logging/
+date: '2026-12-17'
+tags:
+    - attack.t1098.004
+logsource:
+    product: linux
+    service: osquery
+    definition: Map the scheduled result name to QueryName and action to Action. Suppress initial inventory.
+detection:
+    selection:
+        QueryName: authorized_keys
+        Action: added
+    condition: selection
+fields:
+    - Computer
+    - Uid
+    - KeyDigest
+falsepositives:
+    - Approved key rotation and device onboarding
+level: medium

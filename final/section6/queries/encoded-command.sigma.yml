@@ -1,0 +1,30 @@
+title: PowerShell Encoded Argument on a Windows Endpoint
+id: 8ab9629d-94ec-42c5-b6b4-f50f97a72901
+status: test
+description: Look for a PowerShell process with an encoded argument, including abbreviated switches and variable whitespace.
+references:
+    - https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+date: '2026-12-17'
+tags:
+    - attack.t1059.001
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    process:
+        EventID: 1
+        Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+    argument:
+        CommandLine|re: '(?i)(?:^|\s)-(?:e|en|enc|encodedcommand)\s+[A-Za-z0-9+/]{4,}={0,2}(?:\s|$)'
+    condition: process and argument
+fields:
+    - Computer
+    - User
+    - ProcessGuid
+    - ParentImage
+    - Image
+falsepositives:
+    - Approved administrative tools using Base64 for quoting
+level: medium

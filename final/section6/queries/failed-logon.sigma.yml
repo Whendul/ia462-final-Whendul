@@ -1,0 +1,26 @@
+title: Windows Workstation Failed Logon
+id: 3a45b25f-5caf-442e-be32-abe25412d072
+status: test
+description: Capture one failed logon for correlation by host, target and source. A single failure may just be a typo.
+references:
+    - https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4625
+date: '2026-12-17'
+tags:
+    - attack.t1110.001
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4625
+    condition: selection
+fields:
+    - Computer
+    - TargetUserName
+    - IpAddress
+    - LogonType
+    - Status
+    - SubStatus
+falsepositives:
+    - Typing errors and cached service credentials
+level: low

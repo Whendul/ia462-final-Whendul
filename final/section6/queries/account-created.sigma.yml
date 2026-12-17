@@ -1,0 +1,25 @@
+title: Windows Workstation Account Provisioning
+id: 901c5861-43ed-435b-9cd0-965c8dbaef73
+status: test
+description: Compare the new account SID and creator with an approved provisioning request on a workstation.
+references:
+    - https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4720
+date: '2026-12-17'
+tags:
+    - attack.t1136.001
+logsource:
+    product: windows
+    service: security
+    definition: Route workstation events only. Domain controllers require separate handling.
+detection:
+    selection:
+        EventID: 4720
+    condition: selection
+fields:
+    - Computer
+    - SubjectUserName
+    - TargetUserName
+    - TargetSid
+falsepositives:
+    - Authorized setup or help desk requests
+level: low
