@@ -1,0 +1,262 @@
+name: Security pipeline
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, section5-security-pipeline]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  secret-scan:
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: ./.github/workflows/secret-scan.yml
+
+  iac-scan:
+    uses: ./.github/workflows/iac-scan.yml
+
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      archive-sha: ${{ steps.save.outputs.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build one image from Section 3
+        run: |
+          docker build --provenance=false --platform linux/amd64 \
+            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --tag ia462-final:ci -f final/section3/Dockerfile final/
+          test "$(docker inspect -f '{{.Config.User}}' ia462-final:ci)" = appuser
+      - name: Run Flask unit tests in the image
+        run: |
+          docker run --rm --network none --read-only --cap-drop ALL \
+            --security-opt no-new-privileges:true --pids-limit 100 --memory 256m \
+            --tmpfs /tmp:rw,noexec,nosuid,nodev,size=8m \
+            --mount "type=bind,src=$PWD/tests,dst=/tests,readonly" \
+            -e PYTHONPATH=/app ia462-final:ci \
+            /opt/venv/bin/python -m unittest discover -s /tests -v
+      - name: Save the tested image
+        id: save
+        run: |
+          docker save -o image.tar ia462-final:ci
+          echo "sha=$(sha256sum image.tar | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tested-image
+          path: image.tar
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 1
+          overwrite: true
+
+  vulnerability-scan:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tested-image
+      - name: Verify the image archive and load it
+        env:
+          EXPECTED: ${{ needs.build.outputs.archive-sha }}
+        run: |
+          printf '%s  image.tar\n' "$EXPECTED" | sha256sum --check -
+          docker load -i image.tar
+      - name: Block HIGH and CRITICAL findings with Trivy
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        env:
+          TRIVY_IMAGE_SRC: docker
+        with:
+          version: v0.77.0
+          scan-type: image
+          image-ref: ia462-final:ci
+          scanners: vuln
+          severity: HIGH,CRITICAL
+          ignore-unfixed: 'false'
+          exit-code: '1'
+          timeout: 18m
+          cache: 'false'
+          format: table
+          output: trivy-report.txt
+      - name: Display scan report
+        if: always() && hashFiles('trivy-report.txt') != ''
+        run: cat trivy-report.txt
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always() && hashFiles('trivy-report.txt') != ''
+        with:
+          name: trivy-report
+          path: trivy-report.txt
+          overwrite: true
+
+  sbom:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tested-image
+      - name: Generate SPDX and CycloneDX with Syft
+        env:
+          EXPECTED: ${{ needs.build.outputs.archive-sha }}
+          SYFT_CHECK_FOR_APP_UPDATE: 'false'
+        run: |
+          printf '%s  image.tar\n' "$EXPECTED" | sha256sum --check -
+          curl -fsSL --retry 3 https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.tar.gz -o syft.tar.gz
+          echo '8bf6b1b9f1cd0b9eaca595f8f4b45f5d2815850a5b0f78d31fac0023772d24e8  syft.tar.gz' | sha256sum -c -
+          tar -xzf syft.tar.gz syft
+          ./syft scan docker-archive:image.tar -o spdx-json=sbom.spdx.json -o cyclonedx-json=sbom.cdx.json
+          jq -e '.spdxVersion and (.packages | length > 0)' sbom.spdx.json
+          jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' sbom.cdx.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sbom
+          path: sbom.*.json
+          if-no-files-found: error
+          overwrite: true
+
+  dependency-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Audit declared dependencies and the hash-locked build
+        run: |
+          python3 -m venv "$RUNNER_TEMP/audit"
+          source "$RUNNER_TEMP/audit/bin/activate"
+          python -m pip install --quiet pip-audit==2.10.1
+          pip-audit --strict --disable-pip --no-deps -r final/requirements.txt
+          pip-audit --strict --disable-pip --require-hashes -r final/requirements.lock
+          python3 - <<'PY'
+          import pathlib, re
+          def pins(name):
+              text = pathlib.Path("final/requirements." + name).read_text()
+              return {line.split()[0].lower() for line in text.splitlines() if re.match(r"^[\w.-]+==", line)}
+          direct, locked = pins("txt"), pins("lock")
+          if not direct or direct - locked:
+              raise SystemExit("Align direct pins and the hash lock: " + str(sorted(direct - locked)))
+          print(f"{len(direct)} direct pins agree with the {len(locked)} locked packages")
+          PY
+
+  sign:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [build, vulnerability-scan, sbom, dependency-audit, iac-scan, secret-scan]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    outputs:
+      image: ${{ steps.publish.outputs.image }}
+      digest: ${{ steps.publish.outputs.digest }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tested-image
+      - name: Check the archive and install checksum-pinned Cosign
+        env:
+          EXPECTED: ${{ needs.build.outputs.archive-sha }}
+        run: |
+          printf '%s  image.tar\n' "$EXPECTED" | sha256sum --check -
+          docker load -i image.tar
+          curl -fsSL --retry 3 https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64 -o cosign
+          echo '318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6  cosign' | sha256sum -c -
+          chmod +x cosign
+      - name: Publish the scanned image to GHCR
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
+          tag="$image:sha-$GITHUB_SHA"
+          printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker tag ia462-final:ci "$tag"
+          docker push "$tag" | tee push.log
+          digest=$(awk '/digest: sha256:/ {print $3}' push.log | tail -1)
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          echo "image=$image" >> "$GITHUB_OUTPUT"
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+      - name: Sign and verify the image digest with GitHub OIDC
+        env:
+          REF: ${{ steps.publish.outputs.image }}@${{ steps.publish.outputs.digest }}
+        run: |
+          identity="$GITHUB_SERVER_URL/$GITHUB_WORKFLOW_REF"
+          printf 'Image %s\nSigner %s\n' "$REF" "$identity" | tee image-reference.txt
+          ./cosign sign --yes "$REF"
+          ./cosign verify --certificate-identity "$identity" \
+            --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+            "$REF" | tee cosign-verify.json
+          jq -e 'length > 0' cosign-verify.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cosign-verification
+          path: |
+            image-reference.txt
+            cosign-verify.json
+          if-no-files-found: error
+          overwrite: true
+      - if: always()
+        run: docker logout ghcr.io
+
+  provenance:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: sign
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+      attestations: write
+    steps:
+      - name: Authenticate to GHCR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Generate SLSA build provenance
+        id: attest
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-name: ${{ needs.sign.outputs.image }}
+          subject-digest: ${{ needs.sign.outputs.digest }}
+          push-to-registry: true
+          create-storage-record: false
+      - name: Check the attested digest and export the signed envelope
+        env:
+          BUNDLE: ${{ steps.attest.outputs.bundle-path }}
+          IMAGE: ${{ needs.sign.outputs.image }}
+          DIGEST: ${{ needs.sign.outputs.digest }}
+        run: |
+          mkdir -p attestations
+          cp "$BUNDLE" attestations/provenance.sigstore.json
+          jq -ce '.dsseEnvelope | select(.signatures | length > 0)' "$BUNDLE" > attestations/provenance.intoto.jsonl
+          jq -r '.payload' attestations/provenance.intoto.jsonl | base64 -d > statement.json
+          jq -e --arg sha "${DIGEST#sha256:}" \
+            '(.predicateType | startswith("https://slsa.dev/provenance/")) and any(.subject[]; .digest.sha256 == $sha)' statement.json
+          jq '{predicateType,subject}' statement.json
+          echo "Signed subject $IMAGE@$DIGEST"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: slsa-provenance
+          path: attestations/*
+          if-no-files-found: error
+          overwrite: true
+      - if: always()
+        run: docker logout ghcr.io

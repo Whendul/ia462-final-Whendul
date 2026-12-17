@@ -1,0 +1,41 @@
+name: Infrastructure checks
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  checkov:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the application Dockerfile
+        run: |
+          python3 -m venv "$RUNNER_TEMP/checkov"
+          source "$RUNNER_TEMP/checkov/bin/activate"
+          python -m pip install --quiet checkov==3.4.15
+          checkov --framework dockerfile -f final/section3/Dockerfile --skip-download --compact
+  opa-policy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify and install OPA
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/open-policy-agent/opa/releases/download/v1.23.3/opa_linux_amd64_static -o opa
+          echo 'eb9f15fa31dcef64b0becae753dbd3e27ec6fe7641748614d4ea7903af50bd1c  opa' | sha256sum -c -
+          chmod +x opa
+      - name: OPA Dockerfile policy and negative tests
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/opa" test -v final/section5/opa*.rego
+          jq -Rs 'split("\n")' final/section3/Dockerfile > "$RUNNER_TEMP/instructions.json"
+          "$RUNNER_TEMP/opa" eval --format pretty --fail \
+            -d final/section5/opa-policy.rego -i "$RUNNER_TEMP/instructions.json" \
+            '{"allow": data.ia462.docker.allow, "deny": data.ia462.docker.deny}' | tee "$RUNNER_TEMP/decision.json"
+          jq -e '.allow == true and (.deny | length == 0)' "$RUNNER_TEMP/decision.json"

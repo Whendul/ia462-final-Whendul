@@ -1,0 +1,91 @@
+name: Section 4 policy checks
+
+on:
+  push:
+    branches: [section4-enterprise-policy]
+    paths:
+      - '.github/workflows/section4-policy.yml'
+      - 'final/section4/**'
+      - '!final/section4/screenshots/**'
+      - '!final/section4/*.txt'
+      - 'final/section3/Dockerfile'
+      - 'final/section3/run-hardened.sh'
+      - 'final/app/app.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    name: AppArmor and Docker Bench
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Inspect runner and load the application profile
+        run: |
+          docker info --format '{{json .SecurityOptions}}'
+          grep -qx Y /sys/module/apparmor/parameters/enabled
+          docker info --format '{{json .SecurityOptions}}' | grep -F 'name=apparmor'
+          sudo apparmor_parser -r -T final/section4/apparmor-ia462-final
+          sudo grep -Fx 'ia462-final (enforce)' /sys/kernel/security/apparmor/profiles
+          cmp final/section4/daemon.json.sample final/section4/docker/daemon.json.sample
+          sudo dockerd --validate --config-file="$PWD/final/section4/daemon.json.sample"
+      - name: Build from the Section 3 Dockerfile
+        run: |
+          ./bootstrap.sh
+          docker build -t ia462-final:reproduce -f final/section3/Dockerfile final/
+      - name: Verify AppArmor attachment and application health
+        shell: bash
+        run: |
+          mkdir -p evidence
+          bash final/section4/verify-linux.sh | tee evidence/apparmor-check.txt
+      - name: Run Docker Bench for Security
+        run: |
+          bash final/section4/run-bench.sh > evidence/docker-bench-report.txt
+          grep -E 'Docker Bench for Security v|5\.(2|4|11|13|14|22|26|29) - |Checks:|Score:' evidence/docker-bench-report.txt
+          grep -q 'Score:' evidence/docker-bench-report.txt
+      - name: Save Linux evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: section4-linux
+          path: evidence/*.txt
+          if-no-files-found: error
+          retention-days: 14
+
+  windows:
+    name: AppLocker policy test
+    runs-on: windows-2025
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Package the Windows version of Release Check
+        shell: powershell
+        run: |
+          $python = Get-ChildItem "$env:RUNNER_TOOL_CACHE\Python\3.12.*\x64\python.exe" | Select-Object -First 1
+          if (!$python) { throw 'Python 3.12 x64 missing from the hosted runner' }
+          & $python.FullName -m venv .win-build
+          if ($LASTEXITCODE) { throw 'Virtual environment creation failed' }
+          $py = '.\.win-build\Scripts\python.exe'
+          & $py -m pip install --only-binary=:all: --require-hashes -r final/requirements.lock -r final/section4/windows-build.lock
+          if ($LASTEXITCODE) { throw 'Package installation failed' }
+          & $py -m PyInstaller --onefile --noupx --name ReleaseCheck --paths final/app final/section4/windows-entry.py
+          if ($LASTEXITCODE) { throw 'Packaging failed' }
+          New-Item -ItemType Directory -Path 'C:\Program Files\IA462' -Force | Out-Null
+          Copy-Item .\dist\ReleaseCheck.exe 'C:\Program Files\IA462\ReleaseCheck.exe'
+      - name: Test AppLocker allow and default denial without applying policy
+        shell: powershell
+        run: |
+          .\final\section4\test-applocker.ps1 | Tee-Object -FilePath applocker-check.txt
+      - name: Save Windows evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: section4-windows
+          path: applocker-check.txt
+          if-no-files-found: error
+          retention-days: 14
