@@ -1,0 +1,1802 @@
+﻿[
+    {
+        "TimeCreated":  "2026-12-17T11:37:08.5993391Z",
+        "Id":  4688,
+        "RecordId":  679897,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:37:08.5976269Z",
+        "Id":  4672,
+        "RecordId":  679896,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:37:08.5976184Z",
+        "Id":  4624,
+        "RecordId":  679895,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:50.9140378Z",
+        "Id":  4688,
+        "RecordId":  679894,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:47.4978909Z",
+        "Id":  4688,
+        "RecordId":  679893,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:30.4071494Z",
+        "Id":  4688,
+        "RecordId":  679892,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:28.3079845Z",
+        "Id":  4688,
+        "RecordId":  679891,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:28.1357358Z",
+        "Id":  4688,
+        "RecordId":  679890,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:28.1337024Z",
+        "Id":  4672,
+        "RecordId":  679889,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:28.1336943Z",
+        "Id":  4624,
+        "RecordId":  679888,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:26.0005076Z",
+        "Id":  4688,
+        "RecordId":  679887,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:14.7115415Z",
+        "Id":  4688,
+        "RecordId":  679886,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:14.6294487Z",
+        "Id":  4688,
+        "RecordId":  679885,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:04.4258412Z",
+        "Id":  4688,
+        "RecordId":  679884,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:02.1760357Z",
+        "Id":  4688,
+        "RecordId":  679883,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:58.3014574Z",
+        "Id":  4688,
+        "RecordId":  679882,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:52.1072597Z",
+        "Id":  4625,
+        "RecordId":  679881,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:50.3321457Z",
+        "Id":  5379,
+        "RecordId":  679880,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:50.2985440Z",
+        "Id":  4688,
+        "RecordId":  679879,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:49.0421746Z",
+        "Id":  4688,
+        "RecordId":  679878,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:11.0408363Z",
+        "Id":  4688,
+        "RecordId":  679877,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:57.5406942Z",
+        "Id":  4625,
+        "RecordId":  679876,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:57.4111354Z",
+        "Id":  4688,
+        "RecordId":  679875,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:57.4095188Z",
+        "Id":  4672,
+        "RecordId":  679874,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:57.4095101Z",
+        "Id":  4624,
+        "RecordId":  679873,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:51.5522533Z",
+        "Id":  4688,
+        "RecordId":  679872,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:46.3812331Z",
+        "Id":  5379,
+        "RecordId":  679871,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:46.2968245Z",
+        "Id":  4688,
+        "RecordId":  679870,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:10.8096017Z",
+        "Id":  4688,
+        "RecordId":  679869,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:08.8156253Z",
+        "Id":  4688,
+        "RecordId":  679868,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:04.4025803Z",
+        "Id":  4688,
+        "RecordId":  679867,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:04.3129911Z",
+        "Id":  4688,
+        "RecordId":  679866,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:58.3423935Z",
+        "Id":  4688,
+        "RecordId":  679865,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:48.7449672Z",
+        "Id":  4726,
+        "RecordId":  679864,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:48.7446270Z",
+        "Id":  4729,
+        "RecordId":  679863,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:48.7146137Z",
+        "Id":  4738,
+        "RecordId":  679862,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:48.7117152Z",
+        "Id":  4720,
+        "RecordId":  679861,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:48.7101840Z",
+        "Id":  4728,
+        "RecordId":  679860,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:47.2516714Z",
+        "Id":  4688,
+        "RecordId":  679859,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:08.5956146Z",
+        "Id":  4688,
+        "RecordId":  679858,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:08.5938719Z",
+        "Id":  4672,
+        "RecordId":  679857,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:08.5938626Z",
+        "Id":  4624,
+        "RecordId":  679856,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:30.4297265Z",
+        "Id":  4688,
+        "RecordId":  679855,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:28.3273971Z",
+        "Id":  4688,
+        "RecordId":  679854,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:01.1702240Z",
+        "Id":  4688,
+        "RecordId":  679853,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:00.7413265Z",
+        "Id":  4688,
+        "RecordId":  679852,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:45.8361709Z",
+        "Id":  4688,
+        "RecordId":  679851,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:42.3680071Z",
+        "Id":  4688,
+        "RecordId":  679850,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:40.3845700Z",
+        "Id":  4688,
+        "RecordId":  679849,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:39.8461095Z",
+        "Id":  4688,
+        "RecordId":  679848,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:58.3142910Z",
+        "Id":  4688,
+        "RecordId":  679847,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:56.5685970Z",
+        "Id":  4688,
+        "RecordId":  679846,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:48.8671960Z",
+        "Id":  4688,
+        "RecordId":  679845,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:39.6404062Z",
+        "Id":  4688,
+        "RecordId":  679844,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:39.5586654Z",
+        "Id":  4688,
+        "RecordId":  679843,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:31.9492833Z",
+        "Id":  4688,
+        "RecordId":  679842,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:58.6829972Z",
+        "Id":  4688,
+        "RecordId":  679841,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:58.4862470Z",
+        "Id":  4688,
+        "RecordId":  679840,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:58.4456737Z",
+        "Id":  4688,
+        "RecordId":  679839,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:58.4140859Z",
+        "Id":  4688,
+        "RecordId":  679838,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:58.3518348Z",
+        "Id":  4688,
+        "RecordId":  679837,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:46.0391854Z",
+        "Id":  4688,
+        "RecordId":  679836,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:45.5624448Z",
+        "Id":  4688,
+        "RecordId":  679835,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:39.2340575Z",
+        "Id":  4688,
+        "RecordId":  679834,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:36.7466939Z",
+        "Id":  4688,
+        "RecordId":  679833,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:29.1545121Z",
+        "Id":  4688,
+        "RecordId":  679832,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:21.7659676Z",
+        "Id":  4688,
+        "RecordId":  679831,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:21.6738356Z",
+        "Id":  4688,
+        "RecordId":  679830,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:08.7923034Z",
+        "Id":  4688,
+        "RecordId":  679829,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:20.9327328Z",
+        "Id":  4688,
+        "RecordId":  679828,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:18.6535275Z",
+        "Id":  4688,
+        "RecordId":  679827,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:12.3244630Z",
+        "Id":  4688,
+        "RecordId":  679826,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:08.5985305Z",
+        "Id":  4688,
+        "RecordId":  679825,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:08.5968694Z",
+        "Id":  4672,
+        "RecordId":  679824,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:08.5968602Z",
+        "Id":  4624,
+        "RecordId":  679823,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:58.3227805Z",
+        "Id":  4688,
+        "RecordId":  679822,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:42.1716031Z",
+        "Id":  4688,
+        "RecordId":  679821,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:30.4296730Z",
+        "Id":  4688,
+        "RecordId":  679820,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:28.3166938Z",
+        "Id":  4688,
+        "RecordId":  679819,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:01.7936922Z",
+        "Id":  4688,
+        "RecordId":  679818,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:01.7080522Z",
+        "Id":  4688,
+        "RecordId":  679817,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:25:46.2114740Z",
+        "Id":  4688,
+        "RecordId":  679816,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:25:14.2575147Z",
+        "Id":  4688,
+        "RecordId":  679815,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:25:02.5669448Z",
+        "Id":  4688,
+        "RecordId":  679814,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:24:46.2125705Z",
+        "Id":  4688,
+        "RecordId":  679813,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:24:46.2113863Z",
+        "Id":  4688,
+        "RecordId":  679812,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:24:43.3694248Z",
+        "Id":  4688,
+        "RecordId":  679811,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:24:43.3673106Z",
+        "Id":  4672,
+        "RecordId":  679810,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:24:43.3672995Z",
+        "Id":  4624,
+        "RecordId":  679809,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:23:58.3136802Z",
+        "Id":  4688,
+        "RecordId":  679808,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:23:51.7092580Z",
+        "Id":  4688,
+        "RecordId":  679807,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:23:51.7072433Z",
+        "Id":  4672,
+        "RecordId":  679806,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:23:51.7072326Z",
+        "Id":  4624,
+        "RecordId":  679805,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:23:50.3817383Z",
+        "Id":  4688,
+        "RecordId":  679804,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:23:50.3362373Z",
+        "Id":  4688,
+        "RecordId":  679803,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:22:58.9108245Z",
+        "Id":  4688,
+        "RecordId":  679802,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:22:58.7829212Z",
+        "Id":  4688,
+        "RecordId":  679801,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:22:46.1954707Z",
+        "Id":  4688,
+        "RecordId":  679800,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:22:08.5992093Z",
+        "Id":  4688,
+        "RecordId":  679799,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:22:08.5976198Z",
+        "Id":  4672,
+        "RecordId":  679798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:22:08.5976109Z",
+        "Id":  4624,
+        "RecordId":  679797,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:21:46.1861738Z",
+        "Id":  4688,
+        "RecordId":  679796,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:21:30.4331497Z",
+        "Id":  4688,
+        "RecordId":  679795,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:21:28.3166376Z",
+        "Id":  4688,
+        "RecordId":  679794,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:20:58.3087085Z",
+        "Id":  4688,
+        "RecordId":  679793,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:26.7105361Z",
+        "Id":  4688,
+        "RecordId":  679792,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:24.2573178Z",
+        "Id":  4688,
+        "RecordId":  679791,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:18.5836070Z",
+        "Id":  4688,
+        "RecordId":  679790,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:18.5755321Z",
+        "Id":  4688,
+        "RecordId":  679789,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:17.0403367Z",
+        "Id":  4688,
+        "RecordId":  679788,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:02.7012578Z",
+        "Id":  4688,
+        "RecordId":  679787,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:02.6993553Z",
+        "Id":  4672,
+        "RecordId":  679786,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:02.6993484Z",
+        "Id":  4624,
+        "RecordId":  679785,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:01.9397100Z",
+        "Id":  4688,
+        "RecordId":  679784,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:01.9373867Z",
+        "Id":  4672,
+        "RecordId":  679783,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:01.9373780Z",
+        "Id":  4624,
+        "RecordId":  679782,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:01.9145246Z",
+        "Id":  4688,
+        "RecordId":  679781,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:19:01.8375902Z",
+        "Id":  4688,
+        "RecordId":  679780,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:18:30.5271574Z",
+        "Id":  4688,
+        "RecordId":  679779,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:18:30.4226850Z",
+        "Id":  4688,
+        "RecordId":  679778,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:18:25.7400239Z",
+        "Id":  4688,
+        "RecordId":  679777,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:18:25.6968579Z",
+        "Id":  4688,
+        "RecordId":  679776,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:18:23.2756292Z",
+        "Id":  4688,
+        "RecordId":  679775,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:17:58.3116184Z",
+        "Id":  4688,
+        "RecordId":  679774,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:17:43.5028830Z",
+        "Id":  4688,
+        "RecordId":  679773,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:17:08.5910147Z",
+        "Id":  4688,
+        "RecordId":  679772,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:17:08.5890185Z",
+        "Id":  4672,
+        "RecordId":  679771,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:17:08.5890072Z",
+        "Id":  4624,
+        "RecordId":  679770,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:58.0892938Z",
+        "Id":  4688,
+        "RecordId":  679769,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:57.8362984Z",
+        "Id":  4688,
+        "RecordId":  679768,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:57.8131966Z",
+        "Id":  4688,
+        "RecordId":  679767,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:43.5017773Z",
+        "Id":  4688,
+        "RecordId":  679766,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:30.4397202Z",
+        "Id":  4688,
+        "RecordId":  679765,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:28.4014382Z",
+        "Id":  4688,
+        "RecordId":  679764,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:16:28.3257876Z",
+        "Id":  4688,
+        "RecordId":  679763,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:14:58.3089800Z",
+        "Id":  4688,
+        "RecordId":  679762,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:14:28.3527553Z",
+        "Id":  4688,
+        "RecordId":  679761,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:14:28.2810766Z",
+        "Id":  4688,
+        "RecordId":  679760,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:14:22.9916091Z",
+        "Id":  4688,
+        "RecordId":  679759,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:14:21.2492821Z",
+        "Id":  4688,
+        "RecordId":  679758,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:44.9994039Z",
+        "Id":  4688,
+        "RecordId":  679757,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:44.9039802Z",
+        "Id":  4688,
+        "RecordId":  679756,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:12.8212888Z",
+        "Id":  4688,
+        "RecordId":  679755,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:12.6725427Z",
+        "Id":  4688,
+        "RecordId":  679754,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:10.5302187Z",
+        "Id":  4688,
+        "RecordId":  679753,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:08.6055321Z",
+        "Id":  4688,
+        "RecordId":  679752,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:08.6037099Z",
+        "Id":  4672,
+        "RecordId":  679751,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:12:08.6037010Z",
+        "Id":  4624,
+        "RecordId":  679750,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:57.7217123Z",
+        "Id":  4688,
+        "RecordId":  679749,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:53.5156723Z",
+        "Id":  4688,
+        "RecordId":  679748,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:53.4841504Z",
+        "Id":  4688,
+        "RecordId":  679747,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:53.4826197Z",
+        "Id":  4672,
+        "RecordId":  679746,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:53.4826118Z",
+        "Id":  4624,
+        "RecordId":  679745,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:50.3048581Z",
+        "Id":  4688,
+        "RecordId":  679744,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.7906894Z",
+        "Id":  4688,
+        "RecordId":  679743,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.7877502Z",
+        "Id":  4672,
+        "RecordId":  679742,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.7877389Z",
+        "Id":  4624,
+        "RecordId":  679741,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5552447Z",
+        "Id":  5379,
+        "RecordId":  679740,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5551732Z",
+        "Id":  5379,
+        "RecordId":  679739,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5544053Z",
+        "Id":  5379,
+        "RecordId":  679738,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5530123Z",
+        "Id":  5379,
+        "RecordId":  679737,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5529172Z",
+        "Id":  5379,
+        "RecordId":  679736,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5526540Z",
+        "Id":  5379,
+        "RecordId":  679735,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5505377Z",
+        "Id":  5379,
+        "RecordId":  679734,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5504203Z",
+        "Id":  5379,
+        "RecordId":  679733,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.5501622Z",
+        "Id":  5379,
+        "RecordId":  679732,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.4900856Z",
+        "Id":  4688,
+        "RecordId":  679731,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.4884184Z",
+        "Id":  4672,
+        "RecordId":  679730,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:43.4884075Z",
+        "Id":  4624,
+        "RecordId":  679729,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:42.8977871Z",
+        "Id":  4688,
+        "RecordId":  679728,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:41.8421176Z",
+        "Id":  4688,
+        "RecordId":  679727,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:41.7585713Z",
+        "Id":  4688,
+        "RecordId":  679726,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:39.2232566Z",
+        "Id":  4688,
+        "RecordId":  679725,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:35.3288566Z",
+        "Id":  4688,
+        "RecordId":  679724,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:29.8049016Z",
+        "Id":  4688,
+        "RecordId":  679723,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:11:27.7088261Z",
+        "Id":  4688,
+        "RecordId":  679722,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:10:39.2246191Z",
+        "Id":  4688,
+        "RecordId":  679721,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:10:17.2716614Z",
+        "Id":  5061,
+        "RecordId":  679720,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:10:17.1293115Z",
+        "Id":  4688,
+        "RecordId":  679719,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:10:17.0604686Z",
+        "Id":  4688,
+        "RecordId":  679718,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:09:43.2940242Z",
+        "Id":  4688,
+        "RecordId":  679717,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:09:43.2919320Z",
+        "Id":  4672,
+        "RecordId":  679716,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:09:43.2919179Z",
+        "Id":  4624,
+        "RecordId":  679715,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:09:00.3011224Z",
+        "Id":  4688,
+        "RecordId":  679714,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:09:00.2188664Z",
+        "Id":  4688,
+        "RecordId":  679713,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:08:58.3000787Z",
+        "Id":  4688,
+        "RecordId":  679712,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:08:48.7606985Z",
+        "Id":  4688,
+        "RecordId":  679711,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:08:48.7450218Z",
+        "Id":  4688,
+        "RecordId":  679710,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:08:48.7211082Z",
+        "Id":  4688,
+        "RecordId":  679709,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:08:39.2150841Z",
+        "Id":  4688,
+        "RecordId":  679708,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:08:39.2138541Z",
+        "Id":  4688,
+        "RecordId":  679707,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:07:39.2126156Z",
+        "Id":  4688,
+        "RecordId":  679706,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:07:08.5969550Z",
+        "Id":  4688,
+        "RecordId":  679705,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:07:08.5950112Z",
+        "Id":  4672,
+        "RecordId":  679704,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:07:08.5950005Z",
+        "Id":  4624,
+        "RecordId":  679703,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:06:32.8932462Z",
+        "Id":  4688,
+        "RecordId":  679702,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:06:30.4306856Z",
+        "Id":  4688,
+        "RecordId":  679701,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:06:28.3410884Z",
+        "Id":  5061,
+        "RecordId":  679700,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:06:28.3194075Z",
+        "Id":  4688,
+        "RecordId":  679699,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:06:28.1679513Z",
+        "Id":  4688,
+        "RecordId":  679698,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LogName":  "Security",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Creation"
+    }
+]
