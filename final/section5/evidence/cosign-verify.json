@@ -1,0 +1,2 @@
+
+[{"critical":{"identity":{"docker-reference":"ghcr.io/whendul/ia462-final-whendul@sha256:863cf52832e7d2fd5133c0a47fc5a44c89361cfd94a74eda83dce9c4fec44ef7"},"image":{"docker-manifest-digest":"sha256:863cf52832e7d2fd5133c0a47fc5a44c89361cfd94a74eda83dce9c4fec44ef7"},"type":"https://sigstore.dev/cosign/sign/v1"},"optional":{}}]
