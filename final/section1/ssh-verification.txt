@@ -1,0 +1,19 @@
+IA462 FINAL - SSH HARDENING VERIFICATION
+
+Thu Dec 17 02:09:02 EST 2026
+
+SSH Configuration Validation
+Configuration syntax valid
+
+Effective SSH Security Settings
+maxauthtries 3
+permitrootlogin no
+permitemptypasswords no
+
+SSH Service Status
+inactive
+
+Saved Configuration Files
+-rwxrwxrwx 1 wendel wendel 1.4K Dec 17 02:09 common-auth.hardened
+-rwxrwxrwx 1 wendel wendel 2.3K Dec 17 02:09 faillock.conf.hardened
+-rwxrwxrwx 1 wendel wendel 4.2K Dec 17 02:09 sshd_config.hardened

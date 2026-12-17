@@ -1,0 +1,14 @@
+--- osquery-baseline.txt
++++ osquery-after.txt
+@@ -6,0 +7 @@
++users	{"gid": "1004", "shell": "/usr/sbin/nologin", "uid": "1003"}
+@@ -31 +32 @@
+-authorized_keys	[]
++authorized_keys	{"algorithm": "ssh-ed25519", "key_digest": "31ec99886f73eb23c4ea0836841fe7b035c3e1a7b0d5f364019d880abd380cf2", "uid": "1003"}
+@@ -54,0 +56 @@
++suid_bin	{"binary_path": "/tmp/ia462-suid.Dr9juy", "permissions": "S"}
+@@ -78,2 +80,2 @@
+-hash	{"path": "/etc/passwd", "sha256": "477e0810459b42042614455db7f764c518cbbd5ed31fa4084e22ab72b8d39a64"}
+-hash	{"path": "/etc/shadow", "sha256": "500371d5b84f68fd9242317e3bb5930efddad1a4e23161b8730eb0a2b6175dff"}
++hash	{"path": "/etc/passwd", "sha256": "9e86ec0543f939b45af953309165b70a8c3000e71cc7d2958c7bda60fb961915"}
++hash	{"path": "/etc/shadow", "sha256": "bfba4d4d413a9884c4f013e7ba09dad33c038e503c97938dd1c084e11582efae"}

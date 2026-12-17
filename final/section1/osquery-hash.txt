@@ -1,0 +1,3 @@
+{"path": "/etc/passwd", "sha256": "477e0810459b42042614455db7f764c518cbbd5ed31fa4084e22ab72b8d39a64"}
+{"path": "/etc/shadow", "sha256": "500371d5b84f68fd9242317e3bb5930efddad1a4e23161b8730eb0a2b6175dff"}
+{"path": "/etc/sudoers", "sha256": "5bac27ce5ff1a78ace8f3ef81bfd60cbd44810ac3f3d280da9d7649fe90c18f8"}
