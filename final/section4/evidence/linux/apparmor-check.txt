@@ -1,0 +1,14 @@
+ia462-final (enforce)
+f9ce40d1b6075c7c5f764334c75a90fae68cf7687120d7e8bcad18ee30252447
+uid=10001(appuser) gid=10001(appgroup) groups=10001(appgroup),10001(appgroup)
+appuser
+CapEff:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+AppArmor=ia462-final Readonly=true Caps=["ALL"] PIDs=100 Memory=268435456 NanoCPUs=500000000
+Ready at http://127.0.0.1:5080/health
+Application PID 3483 under ia462-final (enforce)
+{"status":"ok"}
+AppArmor read test: [Errno 13] Permission denied: '/etc/alpine-release'
+Network=ia462-final-bridge Privileged=false Binds=null Ports={"8080/tcp":[{"HostIp":"127.0.0.1","HostPort":"5080"}]}
+Driver=bridge ICC=false
