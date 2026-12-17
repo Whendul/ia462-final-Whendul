@@ -1,0 +1,13 @@
+bandit 1.9.4
+  python version = 3.12.16 (main, Nov  5 2026, 19:26:55) [GCC 15.2.0]
+Scan: final/app mounted read-only at /target | network=none | no published ports
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+Bandit exit code: 1
+Bandit scanned 1 file(s), 35 lines, 0 errors
+HIGH=0 | MEDIUM=1 | LOW=0
+B104 MEDIUM /target/app.py:47 — Possible binding to all interfaces.
+Reviewed B104: Section 3 publishes port 8080 on host loopback. Check actual runtime settings separately.
+PASS — no unreviewed findings
