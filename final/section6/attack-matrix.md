@@ -1,0 +1,25 @@
+# Release Check | MITRE ATT&CK coverage
+
+**15 selected techniques across four environments.** Each row ties a behavior to a control in this project. A match calls for investigation. It does not establish that an attack occurred.
+
+| ATT&CK | Technique | Environment | Control and repository evidence | Residual risk |
+| --- | --- | --- | --- | --- |
+| [T1098.004](https://attack.mitre.org/techniques/T1098/004/) | SSH Authorized Keys | Linux | [hunt.sql](../section1/hunt.sql) compares key digests by UID against the baseline. | A key added and removed between polls can disappear. |
+| [T1548.001](https://attack.mitre.org/techniques/T1548/001/) | Setuid and Setgid | Linux | [osquery-diff.txt](../section1/osquery-diff.txt) exposes new privileged binary paths and permission changes. | Replacing a file at the same path can preserve its mode. |
+| [T1547.006](https://attack.mitre.org/techniques/T1547/006/) | Kernel Modules and Extensions | Linux | [hunt.sql](../section1/hunt.sql) inventories loaded module names and sizes for comparison. | A hidden module can evade the host view. |
+| [T1021.004](https://attack.mitre.org/techniques/T1021/004/) | SSH | Linux | [sshd_config.hardened](../section1/sshd_config.hardened) restricts remote access. [Port inventory](../section1/osquery-listening_ports.txt) flags listener changes on review. | An authorized key can be stolen and used on an expected port. |
+| [T1059.001](https://attack.mitre.org/techniques/T1059/001/) | PowerShell | Windows | [Encoded command rule](../section2/encoded-powershell.sigma.yml) matches Sysmon process creation. Lab record 890611 matched. | Other switches and in-process execution can evade the rule. |
+| [T1136.001](https://attack.mitre.org/techniques/T1136/001/) | Local Account | Windows | [Account creation rule](../section2/local-account-creation.sigma.yml) matches Security 4720. Lab record 679861 matched. | Creation alone cannot establish intent or subsequent use. |
+| [T1110.001](https://attack.mitre.org/techniques/T1110/001/) | Password Guessing | Windows | [Failed logon rule](queries/failed-logon.sigma.yml) selects 4625. The proposed alert groups repeated failures. | Slow attempts can stay below the threshold. |
+| [T1204.002](https://attack.mitre.org/techniques/T1204/002/) | Malicious File | Windows | [AppLocker test](../section4/test-applocker.ps1) simulates denying executables outside the approved path. | Simulation provides no enforcement on the workstation. |
+| [T1611](https://attack.mitre.org/techniques/T1611/) | Escape to Host | Docker | [Launcher](../section3/run-hardened.sh) drops all capabilities, applies seccomp and omits the Docker socket. | A shared kernel vulnerability could still allow escape. |
+| [T1003.008](https://attack.mitre.org/techniques/T1003/008/) | /etc/passwd and /etc/shadow | Docker | [AppArmor profile](../section4/apparmor-ia462-final) denies reads of the container shadow file when attached. | The passwd file stays readable. WSL lacked enforcement. |
+| [T1059.004](https://attack.mitre.org/techniques/T1059/004/) | Unix Shell | Docker | [AppArmor](../section4/apparmor-ia462-final) restricts executable paths. [Launcher](../section3/run-hardened.sh) mounts temporary storage noexec. | Allowed BusyBox and Python can still interpret commands. |
+| [T1496.001](https://attack.mitre.org/techniques/T1496/001/) | Compute Hijacking | Docker | [Runtime limits](../section3/run-hardened.sh) bound each instance to 0.5 CPU, 256 MiB and 100 processes. | Misuse can continue within those limits. |
+| [T1195.001](https://attack.mitre.org/techniques/T1195/001/) | Compromise Software Dependencies and Development Tools | Pipeline | [Dependency review](../../.github/workflows/dependency-review.yml) and pip-audit blocked the [Flask downgrade](https://github.com/Whendul/ia462-final-Whendul/pull/7). [Build](../section3/Dockerfile) checks hashes. | A newly compromised package can have a valid pinned hash. |
+| [T1525](https://attack.mitre.org/techniques/T1525/) | Implant Internal Image | Pipeline | [Release workflow](../../.github/workflows/security-pipeline.yml) signs the scanned digest and checks its [provenance](../section5/attestations/provenance.intoto.jsonl). | A consumer can skip verification and pull a different tag. |
+| [T1552.001](https://attack.mitre.org/techniques/T1552/001/) | Credentials In Files | Pipeline | [Gitleaks](../../.github/workflows/secret-scan.yml) checks repository content for recognizable secrets before release. | Unusual tokens may be missed. A committed secret needs rotation. |
+
+**Scope.** The Linux checks compare snapshots. Windows account and process matches came from controlled exercises. The Ubuntu runner enforced AppArmor, while the Windows runner evaluated AppLocker offline. The pipeline evidence records a release and a blocked test PR.
+
+**How to read coverage.** These 15 mappings count each ID once. They describe partial defenses and observations against a selected threat set. They do not measure prevention rates or coverage of the entire Enterprise catalog. [MITRE Enterprise ATT&CK](https://attack.mitre.org/matrices/enterprise/)
