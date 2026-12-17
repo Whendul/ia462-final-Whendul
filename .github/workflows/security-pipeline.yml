@@ -48,6 +48,10 @@ jobs:
             --mount "type=bind,src=$PWD/tests,dst=/tests,readonly" \
             -e PYTHONPATH=/app ia462-final:ci \
             /opt/venv/bin/python -m unittest discover -s /tests -v
+      - name: Build Bandit and scan the Flask source
+        run: |
+          bash final/section7/opensource-project/build.sh
+          bash final/section7/opensource-project/run.sh
       - name: Save the tested image
         id: save
         run: |
