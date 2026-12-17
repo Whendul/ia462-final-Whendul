@@ -1,0 +1,17 @@
+0027
+umask 027
+640 -rw-r----- /tmp/tmp.Pgc9PrZOwn/testfile
+750 drwxr-x--- /tmp/tmp.Pgc9PrZOwn/testfolder
+Id=apport.service
+ActiveState=inactive
+UnitFileState=disabled
+
+Id=landscape-client.service
+ActiveState=inactive
+UnitFileState=disabled
+auth required pam_faillock.so preauth
+auth [default=die] pam_faillock.so authfail
+auth required pam_faillock.so authsucc
+deny = 5
+fail_interval = 900
+unlock_time = 600
