@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppLockerPolicy Version="1">
+  <!-- Standalone simulation only. Never import this policy on a workstation. -->
+  <RuleCollection Type="Exe" EnforcementMode="Enabled">
+    <FilePathRule Id="d1a77c7d-7198-451a-bb55-e087363a421e"
+      Name="Allow the installed Release Check executable"
+      Description="Restrict execution to the application path under administrator control."
+      UserOrGroupSid="S-1-1-0" Action="Allow">
+      <Conditions>
+        <FilePathCondition Path="C:\Program Files\IA462\ReleaseCheck.exe" />
+      </Conditions>
+    </FilePathRule>
+  </RuleCollection>
+</AppLockerPolicy>

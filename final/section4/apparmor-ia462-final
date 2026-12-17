@@ -1,0 +1,33 @@
+# Section 3 uses Alpine, Python 3.12 and BusyBox for runtime checks.
+profile ia462-final flags=(attach_disconnected,mediate_deleted) {
+  network inet stream,
+  network inet dgram,
+  network inet6 stream,
+  network unix,
+  signal (receive),
+  signal (send) peer=ia462-final,
+
+  / r,
+  /app/{,**} r,
+  /opt/venv/{,**} mr,
+  /usr/{,**} mr,
+  /lib/{,**} mr,
+  /bin/{,**} mr,
+  /usr/local/bin/python{,3,3.12} ix,
+  /opt/venv/bin/python{,3,3.12} ix,
+  /{usr/,}bin/{busybox,grep,id,whoami} ix,
+  /etc/{,**} r,
+  /proc/{,**} r,
+  /sys/{,**} r,
+  /dev/{null,zero,random,urandom,tty} rw,
+  /dev/pts/[0-9]* rw,
+  /dev/shm/{,**} rwk,
+  /tmp/{,**} rwk,
+
+  deny /etc/{shadow,gshadow,alpine-release} r,
+  deny /proc/{kcore,keys,sysrq-trigger} rw,
+  deny /proc/*/mem rw,
+  deny /tmp/** mx,
+  deny mount,
+  deny umount,
+}
