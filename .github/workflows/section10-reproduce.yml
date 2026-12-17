@@ -1,0 +1,73 @@
+name: Section 10 reproducibility
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    name: Reproduce on Ubuntu
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - name: Clone the public repository and select the event commit
+        run: |
+          git clone "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" ia462-final-Whendul
+          cd ia462-final-Whendul
+          # A PR tests the proposed merge. A push tests the actual main commit.
+          git fetch --no-tags origin "$GITHUB_REF"
+          git checkout --detach "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git log -1 --oneline
+
+      - name: Check prerequisites
+        working-directory: ia462-final-Whendul
+        run: |
+          ./bootstrap.sh
+          docker version --format 'Docker Engine {{.Server.Version}}'
+
+      - name: Build the release image
+        working-directory: ia462-final-Whendul
+        run: docker build -t ia462-final:reproduce -f final/section3/Dockerfile final/
+
+      - name: Start the hardened container
+        working-directory: ia462-final-Whendul
+        run: ./final/section3/run-hardened.sh
+
+      - name: Verify HTTP responses and loopback binding
+        run: |
+          binding="$(docker port ia462-final 8080/tcp)"
+          echo "Host endpoint $binding"
+          test "$binding" = "127.0.0.1:5080"
+          curl -fsS --max-time 10 --retry 3 --retry-connrefused http://127.0.0.1:5080/ |
+            jq -e 'select(.service == "release-check" and .user_id == 10001)'
+          curl -fsS --max-time 10 --retry 3 --retry-connrefused http://127.0.0.1:5080/health |
+            jq -e 'select(.status == "ok")'
+
+      - name: Verify runtime restrictions
+        run: |
+          test "$(docker exec ia462-final id -u)" = 10001
+          test "$(docker inspect -f '{{.HostConfig.ReadonlyRootfs}}' ia462-final)" = true
+          status="$(docker exec ia462-final cat /proc/1/status)"
+          grep -Ex 'CapEff:[[:space:]]+0+' <<< "$status"
+          grep -Ex 'NoNewPrivs:[[:space:]]+1' <<< "$status"
+          grep -Ex 'Seccomp:[[:space:]]+2' <<< "$status"
+          echo 'PASS - Release Check is healthy on loopback and runs as UID 10001 with a read-only root filesystem.'
+
+      - name: Show recent container logs if a check fails
+        if: failure()
+        run: |
+          if docker container inspect ia462-final >/dev/null 2>&1; then
+            docker logs --tail 30 ia462-final
+          fi
