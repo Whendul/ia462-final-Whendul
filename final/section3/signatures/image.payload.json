@@ -1,0 +1,1 @@
+{"critical":{"identity":{"docker-reference":"127.0.0.1:5050/ia462-final"},"image":{"docker-manifest-digest":"sha256:b01121cd0ba145a943b68c5165651eb1f81536e495b11a96a4e4689ede9aa48b"},"type":"cosign container image signature"},"optional":null}

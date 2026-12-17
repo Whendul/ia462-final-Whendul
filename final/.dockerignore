@@ -1,0 +1,8 @@
+**
+!requirements.lock
+!app/
+app/**
+!app/app.py
+!section3/
+section3/**
+!section3/Dockerfile
