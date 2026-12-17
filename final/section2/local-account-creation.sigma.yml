@@ -1,0 +1,28 @@
+title: New Local User Account on a Windows Workstation
+id: 64faf86c-84a7-4da9-b2ef-2f70e9e9d09d
+status: test
+description: Flags creation of a user account on a workstation, including accounts created in a disabled state. Check the creator and target against approved provisioning requests.
+references:
+    - https://attack.mitre.org/techniques/T1136/001/
+    - https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4720
+date: '2026-12-17'
+tags:
+    - attack.persistence
+    - attack.t1136.001
+logsource:
+    product: windows
+    service: security
+    definition: Apply to Windows workstations with successful User Account Management auditing enabled. Exclude domain controllers from the data source.
+detection:
+    selection:
+        EventID: 4720
+    condition: selection
+fields:
+    - SubjectUserName
+    - TargetUserName
+    - TargetDomainName
+    - TargetSid
+falsepositives:
+    - Help desk staff provisioning a local account
+    - Installation of software that creates a service account
+level: low

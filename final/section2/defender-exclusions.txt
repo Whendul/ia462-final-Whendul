@@ -1,0 +1,10 @@
+﻿
+
+Source                    : Get-MpPreference
+ApplicationFolder         : final\app
+ApplicationFolderExists   : True
+ExplicitExclusionListed   : False
+RealTimeProtectionEnabled : True
+
+
+

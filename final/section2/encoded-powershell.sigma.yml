@@ -1,0 +1,34 @@
+title: PowerShell Started With an Encoded Command
+id: f90f64ed-6292-4f4f-8f71-a07204bba5b8
+status: test
+description: Detects a PowerShell process started with a Base64 command argument. Review the parent process and the decoded text before treating the event as malicious.
+references:
+    - https://attack.mitre.org/techniques/T1059/001/
+    - https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+date: '2026-12-17'
+tags:
+    - attack.execution
+    - attack.t1059.001
+logsource:
+    product: windows
+    service: sysmon
+    definition: Requires Sysmon process creation events with Image and CommandLine.
+detection:
+    selection:
+        EventID: 1
+        Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+        CommandLine|contains:
+            - ' -EncodedCommand '
+            - ' -enc '
+    condition: selection
+fields:
+    - Image
+    - CommandLine
+    - ParentImage
+    - ProcessGuid
+falsepositives:
+    - Deployment tools that encode commands to preserve quoting
+    - Approved administrative scripts
+level: medium

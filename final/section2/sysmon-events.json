@@ -1,0 +1,902 @@
+﻿[
+    {
+        "TimeCreated":  "2026-12-17T11:37:08.6022384Z",
+        "Id":  1,
+        "RecordId":  890682,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:37:03.2563623Z",
+        "Id":  2,
+        "RecordId":  890681,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:56.2899970Z",
+        "Id":  3,
+        "RecordId":  890680,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:56.2899824Z",
+        "Id":  3,
+        "RecordId":  890679,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:56.0401882Z",
+        "Id":  13,
+        "RecordId":  890678,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:54.2192036Z",
+        "Id":  3,
+        "RecordId":  890677,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:54.2191704Z",
+        "Id":  3,
+        "RecordId":  890676,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:47.4998487Z",
+        "Id":  1,
+        "RecordId":  890675,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:26.0070362Z",
+        "Id":  1,
+        "RecordId":  890674,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:23.3780261Z",
+        "Id":  13,
+        "RecordId":  890673,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:14.7145234Z",
+        "Id":  1,
+        "RecordId":  890672,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:14.6327163Z",
+        "Id":  1,
+        "RecordId":  890671,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:05.7129889Z",
+        "Id":  3,
+        "RecordId":  890670,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:05.7129766Z",
+        "Id":  3,
+        "RecordId":  890669,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:36:02.1782582Z",
+        "Id":  1,
+        "RecordId":  890668,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:57.6601907Z",
+        "Id":  3,
+        "RecordId":  890667,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:54.7999335Z",
+        "Id":  3,
+        "RecordId":  890666,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:50.3004114Z",
+        "Id":  1,
+        "RecordId":  890665,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:25.5104356Z",
+        "Id":  3,
+        "RecordId":  890664,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:25.5104201Z",
+        "Id":  3,
+        "RecordId":  890663,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:25.5104075Z",
+        "Id":  3,
+        "RecordId":  890662,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:25.5103826Z",
+        "Id":  3,
+        "RecordId":  890661,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:16.0462540Z",
+        "Id":  2,
+        "RecordId":  890660,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:15.5355291Z",
+        "Id":  22,
+        "RecordId":  890659,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:14.4712824Z",
+        "Id":  5,
+        "RecordId":  890658,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:11.6221993Z",
+        "Id":  13,
+        "RecordId":  890657,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:35:11.0430001Z",
+        "Id":  1,
+        "RecordId":  890656,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:59.0932599Z",
+        "Id":  3,
+        "RecordId":  890655,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:57.4152592Z",
+        "Id":  1,
+        "RecordId":  890654,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:54.9759677Z",
+        "Id":  3,
+        "RecordId":  890653,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:54.9759536Z",
+        "Id":  3,
+        "RecordId":  890652,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:54.9759252Z",
+        "Id":  3,
+        "RecordId":  890651,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:53.4805220Z",
+        "Id":  2,
+        "RecordId":  890650,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:46.3082849Z",
+        "Id":  1,
+        "RecordId":  890649,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:34:00.6363942Z",
+        "Id":  3,
+        "RecordId":  890648,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:54.4653228Z",
+        "Id":  3,
+        "RecordId":  890647,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:48.3325771Z",
+        "Id":  2,
+        "RecordId":  890646,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:38.4100595Z",
+        "Id":  3,
+        "RecordId":  890645,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:38.4100356Z",
+        "Id":  3,
+        "RecordId":  890644,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:24.9497819Z",
+        "Id":  13,
+        "RecordId":  890643,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:10.8114887Z",
+        "Id":  1,
+        "RecordId":  890642,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:09.5622456Z",
+        "Id":  13,
+        "RecordId":  890641,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:08.8217370Z",
+        "Id":  1,
+        "RecordId":  890640,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:04.4046754Z",
+        "Id":  1,
+        "RecordId":  890639,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:33:04.3161676Z",
+        "Id":  1,
+        "RecordId":  890638,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:59.1618602Z",
+        "Id":  3,
+        "RecordId":  890637,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:55.0281021Z",
+        "Id":  3,
+        "RecordId":  890636,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:10.6117583Z",
+        "Id":  3,
+        "RecordId":  890635,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:08.5976671Z",
+        "Id":  1,
+        "RecordId":  890634,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:02.5359049Z",
+        "Id":  3,
+        "RecordId":  890633,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:32:02.5358917Z",
+        "Id":  3,
+        "RecordId":  890632,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:58.6252650Z",
+        "Id":  3,
+        "RecordId":  890631,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:54.4473013Z",
+        "Id":  3,
+        "RecordId":  890630,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:31:32.3392439Z",
+        "Id":  2,
+        "RecordId":  890629,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:59.8442621Z",
+        "Id":  3,
+        "RecordId":  890628,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:58.8558576Z",
+        "Id":  13,
+        "RecordId":  890627,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:54.9194509Z",
+        "Id":  3,
+        "RecordId":  890626,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:30:39.8483287Z",
+        "Id":  1,
+        "RecordId":  890625,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:56.5711155Z",
+        "Id":  1,
+        "RecordId":  890624,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:55.6251515Z",
+        "Id":  3,
+        "RecordId":  890623,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:54.3045751Z",
+        "Id":  3,
+        "RecordId":  890622,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:54.3045619Z",
+        "Id":  3,
+        "RecordId":  890621,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:54.3045518Z",
+        "Id":  3,
+        "RecordId":  890620,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:54.3045397Z",
+        "Id":  3,
+        "RecordId":  890619,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:54.3045282Z",
+        "Id":  3,
+        "RecordId":  890618,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:54.3045047Z",
+        "Id":  3,
+        "RecordId":  890617,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:49.9894421Z",
+        "Id":  13,
+        "RecordId":  890616,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:48.8722096Z",
+        "Id":  1,
+        "RecordId":  890615,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:39.6421064Z",
+        "Id":  1,
+        "RecordId":  890614,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:39.5614562Z",
+        "Id":  1,
+        "RecordId":  890613,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:32.0274082Z",
+        "Id":  11,
+        "RecordId":  890612,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:29:31.9735887Z",
+        "Id":  1,
+        "RecordId":  890611,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:56.9015768Z",
+        "Id":  3,
+        "RecordId":  890610,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:54.8045199Z",
+        "Id":  3,
+        "RecordId":  890609,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:48.2235290Z",
+        "Id":  2,
+        "RecordId":  890608,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:44.5259784Z",
+        "Id":  13,
+        "RecordId":  890607,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:36.7484977Z",
+        "Id":  1,
+        "RecordId":  890606,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:30.3608073Z",
+        "Id":  13,
+        "RecordId":  890605,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:29.1599832Z",
+        "Id":  1,
+        "RecordId":  890604,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:21.7683976Z",
+        "Id":  1,
+        "RecordId":  890603,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:21.6766064Z",
+        "Id":  1,
+        "RecordId":  890602,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:08.9081478Z",
+        "Id":  11,
+        "RecordId":  890601,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:28:08.8091876Z",
+        "Id":  1,
+        "RecordId":  890600,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:54.6244867Z",
+        "Id":  3,
+        "RecordId":  890599,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:54.1086546Z",
+        "Id":  3,
+        "RecordId":  890598,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:26.7415997Z",
+        "Id":  13,
+        "RecordId":  890597,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:18.6554715Z",
+        "Id":  1,
+        "RecordId":  890596,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:12.3302719Z",
+        "Id":  1,
+        "RecordId":  890595,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:10.7367338Z",
+        "Id":  3,
+        "RecordId":  890594,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:10.7367287Z",
+        "Id":  3,
+        "RecordId":  890593,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:10.7367215Z",
+        "Id":  3,
+        "RecordId":  890592,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:10.7367153Z",
+        "Id":  3,
+        "RecordId":  890591,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:10.7367004Z",
+        "Id":  3,
+        "RecordId":  890590,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:27:08.6004982Z",
+        "Id":  1,
+        "RecordId":  890589,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:54.6583050Z",
+        "Id":  3,
+        "RecordId":  890588,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:54.6582387Z",
+        "Id":  3,
+        "RecordId":  890587,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:32.4924979Z",
+        "Id":  2,
+        "RecordId":  890586,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:07.7176958Z",
+        "Id":  13,
+        "RecordId":  890585,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:01.7956253Z",
+        "Id":  1,
+        "RecordId":  890584,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    },
+    {
+        "TimeCreated":  "2026-12-17T11:26:01.7111803Z",
+        "Id":  1,
+        "RecordId":  890583,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LogName":  "Microsoft-Windows-Sysmon/Operational",
+        "LevelDisplayName":  "Information",
+        "TaskDisplayName":  "Process Create (rule: ProcessCreate)"
+    }
+]
